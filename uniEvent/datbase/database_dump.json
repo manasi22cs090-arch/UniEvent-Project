@@ -1,0 +1,28 @@
+[{
+  "_id": {
+    "$oid": "69418eee7a09a429819a4d4d"
+  },
+  "club_name": "hellfire",
+  "title": "rock",
+  "date": {
+    "$date": "2022-12-03T00:00:00.000Z"
+  },
+  "location": "california",
+  "capacity": 200,
+  "registered_students": [],
+  "feedback": []
+},
+{
+  "_id": {
+    "$oid": "69419010e799343c14943878"
+  },
+  "club_name": "edge",
+  "title": "party",
+  "date": {
+    "$date": "2025-03-04T00:00:00.000Z"
+  },
+  "location": "manipal",
+  "capacity": 100,
+  "registered_students": [],
+  "feedback": []
+}]
